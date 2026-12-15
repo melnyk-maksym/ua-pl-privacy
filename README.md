@@ -1,6 +1,6 @@
 # Політика конфіденційності · Polityka prywatności · Privacy policy
 
-**UA-PL автоперемикач** · автор / autor / author: Maksym Melnyk · оновлено / zaktualizowano / updated: 15.12.2026
+**EN-UA-PL Switcher** (EN-UA-PL автоперемикач, EN-UA-PL Przełącznik klawiatury) · автор / autor / author: Maksym Melnyk · оновлено / zaktualizowano / updated: 15.12.2026
 
 ## Українська
 
